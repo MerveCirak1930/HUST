@@ -8,13 +8,13 @@ Bu depo, **DFGC-2023 Video Realism Assessment (DFGC-VRA)** yarışmasında 2. s�
 
 Makalede önerilen topluluk (ensemble) mimarisi, ekstra harici veri setleri kullanılmadan yalnızca yarışmanın **700 videoluk eğitim seti** üzerinde 5 temel model olarak sıfırdan PyTorch ile eğitilmiştir:
 
-* **Model-1 (`ConvNeXt-Tiny`, %80 Train, 3.000 iter):** `384×384` çözünürlükte 20 kare örneklemesi ve çok bileşenli kayıp fonksiyonu (\(L = L_{\text{MAE}} + 0.5 L_{\text{PLCC}} + L_{\text{rank}}\)) ile eğitilmiştir.
-* **Model-2 (`ConvNeXt-Tiny`, %80 Train, 5.500 iter):** Daha uzun iterasyon süresiyle eğitilmiş temel uzamsal omurga modelidir.
+* **Model-1 (`ConvNeXt-Tiny`, %80 Train, 3.000 iter):** `384×384` çözünürlükte 20 kare örneklemesi ve çok bileşenli kayıp fonksiyonu ($L = L_{\text{MAE}} + 0.5 L_{\text{PLCC}} + L_{\text{rank}}$) ile eğitilmiştir.
+* **Model-2 (`ConvNeXt-Tiny`, %80 Train, 5.500 iter):** 5.500 iterasyonluk daha uzun eğitim takvimiyle ince ayar yapılan ve hem tekil değerlendirmede hem de Model-4 LSTM ağı için sabitlenmiş öznitelik çıkarıcı (feature extractor) olarak kullanılan uzamsal omurga modelidir.
 * **Model-3 (`ConvNeXt-Tiny`, %100 Train, 9.000 iter):** Eğitim verisinin tamamı üzerinde yüksek iterasyonla eğitilmiş uzamsal modeldir.
-* **Model-4 (`2-Layer LSTM + Frozen Model-2`, %100 Train, 540 iter):** Sabitlenmiş Model-2'den çıkarılan \(20 \times 768\) boyutlu öznitelik dizileri üzerinden zamansal tutarlılığı modelleyen 2 katmanlı LSTM ağıdır (özellikle **Phase 3** setinde en yüksek tekil skoru vermiştir).
+* **Model-4 (`2-Layer LSTM + Frozen Model-2`, %100 Train, 540 iter):** Sabitlenmiş Model-2'den çıkarılan $20 \times 768$ boyutlu öznitelik dizileri üzerinden zamansal tutarlılığı modelleyen 2 katmanlı LSTM ağıdır (özellikle **Phase 3** setinde en yüksek tekil skoru vermiştir).
 * **Model-5 (`ConvNeXt-Tiny 5-Fold CV`, Batch Size 48):** 5 katlı çapraz doğrulama ile eğitilmiş ve tahminleri birleştirilmiş ConvNeXt topluluğudur.
 * **Ensemble Stratejileri:**
-  * **Mean Ensemble:** 5 temel modelin eşit ağırlıklı (\(0.20 \times 5\)) ortalaması.
+  * **Mean Ensemble:** 5 temel modelin eşit ağırlıklı ($0.20 \times 5$) ortalaması.
   * **Weighted Ensemble (Per-Phase Optimized):** Her test fazı (`Phase 1`, `Phase 2`, `Phase 3`) için simplex üzerinde optimize edilmiş ağırlık birleşimi.
 
 ---
