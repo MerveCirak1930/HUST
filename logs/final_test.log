@@ -1,0 +1,30 @@
+
+================ Test-1 (300 video) ================
+Model-1      | MSE: 0.2644 | R2: 0.5113 | PLCC: 0.7402 | SRCC: 0.7013 | Score: 0.7208
+Model-2      | MSE: 0.2571 | R2: 0.5248 | PLCC: 0.7357 | SRCC: 0.6831 | Score: 0.7094
+Model-3      | MSE: 0.2156 | R2: 0.6015 | PLCC: 0.7814 | SRCC: 0.7341 | Score: 0.7578
+Model-4      | MSE: 0.2599 | R2: 0.5198 | PLCC: 0.7441 | SRCC: 0.7051 | Score: 0.7246
+Model-5      | MSE: 0.2382 | R2: 0.5599 | PLCC: 0.7616 | SRCC: 0.7163 | Score: 0.7390
+--> Mean Ensemble     | MSE: 0.2319 | R2: 0.5715 | PLCC: 0.7638 | SRCC: 0.7200 | Score: 0.7419
+--> Weighted Ensemble | MSE: 0.2319 | R2: 0.5715 | PLCC: 0.7638 | SRCC: 0.7200 | Score: 0.7419
+
+================ Test-2 (280 video) ================
+Model-1      | MSE: 0.1239 | R2: 0.8396 | PLCC: 0.9186 | SRCC: 0.9182 | Score: 0.9184
+Model-2      | MSE: 0.1237 | R2: 0.8398 | PLCC: 0.9187 | SRCC: 0.9160 | Score: 0.9174
+Model-3      | MSE: 0.1158 | R2: 0.8500 | PLCC: 0.9249 | SRCC: 0.9178 | Score: 0.9213
+Model-4      | MSE: 0.1327 | R2: 0.8282 | PLCC: 0.9191 | SRCC: 0.9103 | Score: 0.9147
+Model-5      | MSE: 0.1054 | R2: 0.8636 | PLCC: 0.9296 | SRCC: 0.9234 | Score: 0.9265
+--> Mean Ensemble     | MSE: 0.1120 | R2: 0.8549 | PLCC: 0.9270 | SRCC: 0.9222 | Score: 0.9246
+--> Weighted Ensemble | MSE: 0.1120 | R2: 0.8549 | PLCC: 0.9270 | SRCC: 0.9222 | Score: 0.9246
+
+================ Test-3 (120 video) ================
+Model-1      | MSE: 0.2280 | R2: 0.6524 | PLCC: 0.8208 | SRCC: 0.7614 | Score: 0.7911
+Model-2      | MSE: 0.1995 | R2: 0.6959 | PLCC: 0.8409 | SRCC: 0.7729 | Score: 0.8069
+Model-3      | MSE: 0.1919 | R2: 0.7075 | PLCC: 0.8558 | SRCC: 0.7902 | Score: 0.8230
+Model-4      | MSE: 0.1952 | R2: 0.7024 | PLCC: 0.8616 | SRCC: 0.8209 | Score: 0.8413
+Model-5      | MSE: 0.1808 | R2: 0.7243 | PLCC: 0.8546 | SRCC: 0.8061 | Score: 0.8304
+--> Mean Ensemble     | MSE: 0.1852 | R2: 0.7176 | PLCC: 0.8549 | SRCC: 0.7978 | Score: 0.8264
+--> Weighted Ensemble | MSE: 0.1852 | R2: 0.7176 | PLCC: 0.8549 | SRCC: 0.7978 | Score: 0.8264
+
+=== GENEL ORTALAMA FINAL SCORE ===
+Mean Ensemble Final Score: 0.8310 | Weighted Ensemble Final Score: 0.8310

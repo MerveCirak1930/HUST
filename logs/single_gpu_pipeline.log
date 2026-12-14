@@ -1,0 +1,468 @@
+nohup: ignoring input
+2026-12-10 21:59:34,304 - === Model-1 Eğitimi Başlıyor (GPU: 0) ===
+/home/merve/Projelerim/HUST/DFGC2023-2nd/venv/lib/python3.10/site-packages/albumentations/core/validation.py:114: UserWarning: ShiftScaleRotate is a special case of Affine transform. Please use Affine transform instead.
+  original_init(self, **validated_kwargs)
+2026-12-10 21:59:56,016 - Iter [100/3000] | Loss: 1.3922 | LR: 1.00e-04 | Elapsed: 21.3s
+2026-12-10 22:00:16,621 - Iter [200/3000] | Loss: 0.8764 | LR: 1.00e-04 | Elapsed: 41.9s
+2026-12-10 22:00:37,240 - Iter [300/3000] | Loss: 0.6560 | LR: 1.00e-04 | Elapsed: 62.6s
+2026-12-10 22:00:58,044 - Iter [400/3000] | Loss: 0.5789 | LR: 1.00e-04 | Elapsed: 83.4s
+2026-12-10 22:01:18,697 - Iter [500/3000] | Loss: 0.5340 | LR: 3.00e-05 | Elapsed: 104.0s
+2026-12-10 22:01:23,177 - [VAL @ Iter 500] MSE: 0.3115 | R2: 0.4955 | PLCC: 0.8377 | SRCC: 0.8287 | Score: 0.8332
+2026-12-10 22:01:23,239 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_1_best.pth (Score: 0.8332)
+2026-12-10 22:01:43,928 - Iter [600/3000] | Loss: 0.4084 | LR: 3.00e-05 | Elapsed: 129.2s
+2026-12-10 22:02:04,608 - Iter [700/3000] | Loss: 0.3495 | LR: 3.00e-05 | Elapsed: 149.9s
+2026-12-10 22:02:25,468 - Iter [800/3000] | Loss: 0.3264 | LR: 3.00e-05 | Elapsed: 170.8s
+2026-12-10 22:02:46,158 - Iter [900/3000] | Loss: 0.2980 | LR: 3.00e-05 | Elapsed: 191.5s
+2026-12-10 22:03:06,842 - Iter [1000/3000] | Loss: 0.3057 | LR: 9.00e-06 | Elapsed: 212.2s
+2026-12-10 22:03:11,481 - [VAL @ Iter 1000] MSE: 0.1937 | R2: 0.6864 | PLCC: 0.8541 | SRCC: 0.8511 | Score: 0.8526
+2026-12-10 22:03:11,544 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_1_best.pth (Score: 0.8526)
+2026-12-10 22:03:32,380 - Iter [1100/3000] | Loss: 0.2638 | LR: 9.00e-06 | Elapsed: 237.7s
+2026-12-10 22:03:53,056 - Iter [1200/3000] | Loss: 0.2536 | LR: 9.00e-06 | Elapsed: 258.4s
+2026-12-10 22:04:13,740 - Iter [1300/3000] | Loss: 0.2399 | LR: 9.00e-06 | Elapsed: 279.1s
+2026-12-10 22:04:34,411 - Iter [1400/3000] | Loss: 0.2435 | LR: 9.00e-06 | Elapsed: 299.7s
+2026-12-10 22:04:55,270 - Iter [1500/3000] | Loss: 0.2267 | LR: 2.70e-06 | Elapsed: 320.6s
+2026-12-10 22:04:59,717 - [VAL @ Iter 1500] MSE: 0.1696 | R2: 0.7254 | PLCC: 0.8596 | SRCC: 0.8556 | Score: 0.8576
+2026-12-10 22:04:59,783 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_1_best.pth (Score: 0.8576)
+2026-12-10 22:05:20,456 - Iter [1600/3000] | Loss: 0.2186 | LR: 2.70e-06 | Elapsed: 345.8s
+2026-12-10 22:05:41,131 - Iter [1700/3000] | Loss: 0.2214 | LR: 2.70e-06 | Elapsed: 366.4s
+2026-12-10 22:06:01,965 - Iter [1800/3000] | Loss: 0.2183 | LR: 2.70e-06 | Elapsed: 387.3s
+2026-12-10 22:06:22,641 - Iter [1900/3000] | Loss: 0.2033 | LR: 2.70e-06 | Elapsed: 408.0s
+2026-12-10 22:06:43,327 - Iter [2000/3000] | Loss: 0.2107 | LR: 8.10e-07 | Elapsed: 428.6s
+2026-12-10 22:06:47,549 - [VAL @ Iter 2000] MSE: 0.1614 | R2: 0.7386 | PLCC: 0.8627 | SRCC: 0.8557 | Score: 0.8592
+2026-12-10 22:06:47,593 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_1_best.pth (Score: 0.8592)
+2026-12-10 22:07:08,266 - Iter [2100/3000] | Loss: 0.2108 | LR: 8.10e-07 | Elapsed: 453.6s
+2026-12-10 22:07:29,124 - Iter [2200/3000] | Loss: 0.2055 | LR: 8.10e-07 | Elapsed: 474.4s
+2026-12-10 22:07:49,790 - Iter [2300/3000] | Loss: 0.2000 | LR: 8.10e-07 | Elapsed: 495.1s
+2026-12-10 22:08:10,477 - Iter [2400/3000] | Loss: 0.1997 | LR: 8.10e-07 | Elapsed: 515.8s
+2026-12-10 22:08:31,322 - Iter [2500/3000] | Loss: 0.2063 | LR: 8.10e-07 | Elapsed: 536.6s
+2026-12-10 22:08:35,704 - [VAL @ Iter 2500] MSE: 0.1611 | R2: 0.7392 | PLCC: 0.8633 | SRCC: 0.8574 | Score: 0.8604
+2026-12-10 22:08:35,744 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_1_best.pth (Score: 0.8604)
+2026-12-10 22:08:56,421 - Iter [2600/3000] | Loss: 0.2058 | LR: 8.10e-07 | Elapsed: 561.7s
+2026-12-10 22:09:17,100 - Iter [2700/3000] | Loss: 0.1944 | LR: 8.10e-07 | Elapsed: 582.4s
+2026-12-10 22:09:37,768 - Iter [2800/3000] | Loss: 0.2024 | LR: 8.10e-07 | Elapsed: 603.1s
+2026-12-10 22:09:58,628 - Iter [2900/3000] | Loss: 0.2023 | LR: 8.10e-07 | Elapsed: 623.9s
+2026-12-10 22:10:19,310 - Iter [3000/3000] | Loss: 0.1971 | LR: 8.10e-07 | Elapsed: 644.6s
+2026-12-10 22:10:23,795 - [VAL @ Iter 3000] MSE: 0.1630 | R2: 0.7361 | PLCC: 0.8625 | SRCC: 0.8567 | Score: 0.8596
+2026-12-10 22:10:23,935 - === Model-2 Eğitimi Başlıyor (GPU: 0) ===
+/home/merve/Projelerim/HUST/DFGC2023-2nd/venv/lib/python3.10/site-packages/albumentations/core/validation.py:114: UserWarning: ShiftScaleRotate is a special case of Affine transform. Please use Affine transform instead.
+  original_init(self, **validated_kwargs)
+2026-12-10 22:10:45,011 - Iter [100/5500] | Loss: 1.4042 | LR: 1.00e-04 | Elapsed: 20.8s
+2026-12-10 22:11:05,690 - Iter [200/5500] | Loss: 0.8544 | LR: 1.00e-04 | Elapsed: 41.5s
+2026-12-10 22:11:26,369 - Iter [300/5500] | Loss: 0.6998 | LR: 1.00e-04 | Elapsed: 62.2s
+2026-12-10 22:11:47,221 - Iter [400/5500] | Loss: 0.6164 | LR: 1.00e-04 | Elapsed: 83.0s
+2026-12-10 22:12:07,910 - Iter [500/5500] | Loss: 0.5387 | LR: 1.00e-04 | Elapsed: 103.7s
+2026-12-10 22:12:12,064 - [VAL @ Iter 500] MSE: 0.2089 | R2: 0.6618 | PLCC: 0.8248 | SRCC: 0.8175 | Score: 0.8212
+2026-12-10 22:12:12,117 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_2_best.pth (Score: 0.8212)
+2026-12-10 22:12:32,803 - Iter [600/5500] | Loss: 0.5053 | LR: 1.00e-04 | Elapsed: 128.6s
+2026-12-10 22:12:53,474 - Iter [700/5500] | Loss: 0.4457 | LR: 1.00e-04 | Elapsed: 149.3s
+2026-12-10 22:13:14,339 - Iter [800/5500] | Loss: 0.4011 | LR: 1.00e-04 | Elapsed: 170.2s
+2026-12-10 22:13:35,019 - Iter [900/5500] | Loss: 0.3850 | LR: 1.00e-04 | Elapsed: 190.8s
+2026-12-10 22:13:55,696 - Iter [1000/5500] | Loss: 0.3561 | LR: 3.00e-05 | Elapsed: 211.5s
+2026-12-10 22:13:59,847 - [VAL @ Iter 1000] MSE: 0.1751 | R2: 0.7165 | PLCC: 0.8526 | SRCC: 0.8513 | Score: 0.8520
+2026-12-10 22:13:59,903 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_2_best.pth (Score: 0.8520)
+2026-12-10 22:14:20,766 - Iter [1100/5500] | Loss: 0.2832 | LR: 3.00e-05 | Elapsed: 236.6s
+2026-12-10 22:14:41,451 - Iter [1200/5500] | Loss: 0.2565 | LR: 3.00e-05 | Elapsed: 257.3s
+2026-12-10 22:15:02,139 - Iter [1300/5500] | Loss: 0.2385 | LR: 3.00e-05 | Elapsed: 278.0s
+2026-12-10 22:15:22,817 - Iter [1400/5500] | Loss: 0.2394 | LR: 3.00e-05 | Elapsed: 298.6s
+2026-12-10 22:15:43,688 - Iter [1500/5500] | Loss: 0.2322 | LR: 3.00e-05 | Elapsed: 319.5s
+2026-12-10 22:15:47,787 - [VAL @ Iter 1500] MSE: 0.1686 | R2: 0.7270 | PLCC: 0.8551 | SRCC: 0.8499 | Score: 0.8525
+2026-12-10 22:15:47,842 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_2_best.pth (Score: 0.8525)
+2026-12-10 22:16:08,527 - Iter [1600/5500] | Loss: 0.2367 | LR: 3.00e-05 | Elapsed: 344.4s
+2026-12-10 22:16:29,202 - Iter [1700/5500] | Loss: 0.2286 | LR: 3.00e-05 | Elapsed: 365.0s
+2026-12-10 22:16:50,068 - Iter [1800/5500] | Loss: 0.2214 | LR: 3.00e-05 | Elapsed: 385.9s
+2026-12-10 22:17:10,749 - Iter [1900/5500] | Loss: 0.1924 | LR: 9.00e-06 | Elapsed: 406.6s
+2026-12-10 22:17:31,435 - Iter [2000/5500] | Loss: 0.1803 | LR: 9.00e-06 | Elapsed: 427.3s
+2026-12-10 22:17:35,571 - [VAL @ Iter 2000] MSE: 0.1762 | R2: 0.7146 | PLCC: 0.8516 | SRCC: 0.8471 | Score: 0.8493
+2026-12-10 22:17:56,253 - Iter [2100/5500] | Loss: 0.1846 | LR: 9.00e-06 | Elapsed: 452.1s
+2026-12-10 22:18:17,122 - Iter [2200/5500] | Loss: 0.1640 | LR: 9.00e-06 | Elapsed: 472.9s
+2026-12-10 22:18:37,796 - Iter [2300/5500] | Loss: 0.1721 | LR: 9.00e-06 | Elapsed: 493.6s
+2026-12-10 22:18:58,486 - Iter [2400/5500] | Loss: 0.1695 | LR: 9.00e-06 | Elapsed: 514.3s
+2026-12-10 22:19:19,338 - Iter [2500/5500] | Loss: 0.1698 | LR: 9.00e-06 | Elapsed: 535.2s
+2026-12-10 22:19:23,452 - [VAL @ Iter 2500] MSE: 0.1667 | R2: 0.7300 | PLCC: 0.8572 | SRCC: 0.8515 | Score: 0.8544
+2026-12-10 22:19:23,506 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_2_best.pth (Score: 0.8544)
+2026-12-10 22:19:44,189 - Iter [2600/5500] | Loss: 0.1590 | LR: 9.00e-06 | Elapsed: 560.0s
+2026-12-10 22:20:04,869 - Iter [2700/5500] | Loss: 0.1661 | LR: 9.00e-06 | Elapsed: 580.7s
+2026-12-10 22:20:25,550 - Iter [2800/5500] | Loss: 0.1521 | LR: 2.70e-06 | Elapsed: 601.4s
+2026-12-10 22:20:46,400 - Iter [2900/5500] | Loss: 0.1481 | LR: 2.70e-06 | Elapsed: 622.2s
+2026-12-10 22:21:07,089 - Iter [3000/5500] | Loss: 0.1487 | LR: 2.70e-06 | Elapsed: 642.9s
+2026-12-10 22:21:11,220 - [VAL @ Iter 3000] MSE: 0.1681 | R2: 0.7278 | PLCC: 0.8576 | SRCC: 0.8530 | Score: 0.8553
+2026-12-10 22:21:11,269 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_2_best.pth (Score: 0.8553)
+2026-12-10 22:21:31,959 - Iter [3100/5500] | Loss: 0.1478 | LR: 2.70e-06 | Elapsed: 667.8s
+2026-12-10 22:21:52,827 - Iter [3200/5500] | Loss: 0.1414 | LR: 2.70e-06 | Elapsed: 688.7s
+2026-12-10 22:22:13,518 - Iter [3300/5500] | Loss: 0.1448 | LR: 2.70e-06 | Elapsed: 709.3s
+2026-12-10 22:22:34,195 - Iter [3400/5500] | Loss: 0.1403 | LR: 2.70e-06 | Elapsed: 730.0s
+2026-12-10 22:22:54,874 - Iter [3500/5500] | Loss: 0.1453 | LR: 2.70e-06 | Elapsed: 750.7s
+2026-12-10 22:22:59,036 - [VAL @ Iter 3500] MSE: 0.1673 | R2: 0.7291 | PLCC: 0.8575 | SRCC: 0.8527 | Score: 0.8551
+2026-12-10 22:23:19,888 - Iter [3600/5500] | Loss: 0.1440 | LR: 2.70e-06 | Elapsed: 775.7s
+2026-12-10 22:23:40,558 - Iter [3700/5500] | Loss: 0.1386 | LR: 8.10e-07 | Elapsed: 796.4s
+2026-12-10 22:24:01,231 - Iter [3800/5500] | Loss: 0.1357 | LR: 8.10e-07 | Elapsed: 817.1s
+2026-12-10 22:24:22,073 - Iter [3900/5500] | Loss: 0.1379 | LR: 8.10e-07 | Elapsed: 837.9s
+2026-12-10 22:24:42,755 - Iter [4000/5500] | Loss: 0.1301 | LR: 8.10e-07 | Elapsed: 858.6s
+2026-12-10 22:24:46,875 - [VAL @ Iter 4000] MSE: 0.1688 | R2: 0.7267 | PLCC: 0.8567 | SRCC: 0.8540 | Score: 0.8554
+2026-12-10 22:24:46,930 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_2_best.pth (Score: 0.8554)
+2026-12-10 22:25:07,608 - Iter [4100/5500] | Loss: 0.1425 | LR: 8.10e-07 | Elapsed: 883.4s
+2026-12-10 22:25:28,289 - Iter [4200/5500] | Loss: 0.1348 | LR: 8.10e-07 | Elapsed: 904.1s
+2026-12-10 22:25:49,156 - Iter [4300/5500] | Loss: 0.1357 | LR: 8.10e-07 | Elapsed: 925.0s
+2026-12-10 22:26:09,840 - Iter [4400/5500] | Loss: 0.1334 | LR: 8.10e-07 | Elapsed: 945.7s
+2026-12-10 22:26:30,512 - Iter [4500/5500] | Loss: 0.1379 | LR: 8.10e-07 | Elapsed: 966.3s
+2026-12-10 22:26:34,687 - [VAL @ Iter 4500] MSE: 0.1693 | R2: 0.7259 | PLCC: 0.8564 | SRCC: 0.8529 | Score: 0.8547
+2026-12-10 22:26:55,521 - Iter [4600/5500] | Loss: 0.1350 | LR: 8.10e-07 | Elapsed: 991.3s
+2026-12-10 22:27:16,193 - Iter [4700/5500] | Loss: 0.1335 | LR: 8.10e-07 | Elapsed: 1012.0s
+2026-12-10 22:27:36,864 - Iter [4800/5500] | Loss: 0.1364 | LR: 8.10e-07 | Elapsed: 1032.7s
+2026-12-10 22:27:57,536 - Iter [4900/5500] | Loss: 0.1343 | LR: 8.10e-07 | Elapsed: 1053.4s
+2026-12-10 22:28:18,401 - Iter [5000/5500] | Loss: 0.1309 | LR: 8.10e-07 | Elapsed: 1074.2s
+2026-12-10 22:28:22,559 - [VAL @ Iter 5000] MSE: 0.1675 | R2: 0.7288 | PLCC: 0.8573 | SRCC: 0.8538 | Score: 0.8556
+2026-12-10 22:28:22,612 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_2_best.pth (Score: 0.8556)
+2026-12-10 22:28:43,283 - Iter [5100/5500] | Loss: 0.1408 | LR: 8.10e-07 | Elapsed: 1099.1s
+2026-12-10 22:29:03,953 - Iter [5200/5500] | Loss: 0.1302 | LR: 8.10e-07 | Elapsed: 1119.8s
+2026-12-10 22:29:24,803 - Iter [5300/5500] | Loss: 0.1352 | LR: 8.10e-07 | Elapsed: 1140.6s
+2026-12-10 22:29:45,468 - Iter [5400/5500] | Loss: 0.1257 | LR: 8.10e-07 | Elapsed: 1161.3s
+2026-12-10 22:30:06,142 - Iter [5500/5500] | Loss: 0.1324 | LR: 8.10e-07 | Elapsed: 1182.0s
+2026-12-10 22:30:10,346 - [VAL @ Iter 5500] MSE: 0.1700 | R2: 0.7248 | PLCC: 0.8570 | SRCC: 0.8540 | Score: 0.8555
+2026-12-10 22:30:10,482 - === Model-3 Eğitimi Başlıyor (GPU: 0) ===
+/home/merve/Projelerim/HUST/DFGC2023-2nd/venv/lib/python3.10/site-packages/albumentations/core/validation.py:114: UserWarning: ShiftScaleRotate is a special case of Affine transform. Please use Affine transform instead.
+  original_init(self, **validated_kwargs)
+2026-12-10 22:30:31,546 - Iter [100/9000] | Loss: 1.3644 | LR: 1.00e-04 | Elapsed: 20.8s
+2026-12-10 22:30:52,216 - Iter [200/9000] | Loss: 0.8459 | LR: 1.00e-04 | Elapsed: 41.5s
+2026-12-10 22:31:12,886 - Iter [300/9000] | Loss: 0.7730 | LR: 1.00e-04 | Elapsed: 62.2s
+2026-12-10 22:31:33,567 - Iter [400/9000] | Loss: 0.6279 | LR: 1.00e-04 | Elapsed: 82.8s
+2026-12-10 22:31:54,421 - Iter [500/9000] | Loss: 0.5847 | LR: 1.00e-04 | Elapsed: 103.7s
+2026-12-10 22:32:15,106 - Iter [600/9000] | Loss: 0.5260 | LR: 1.00e-04 | Elapsed: 124.4s
+2026-12-10 22:32:35,780 - Iter [700/9000] | Loss: 0.4914 | LR: 1.00e-04 | Elapsed: 145.1s
+2026-12-10 22:32:56,456 - Iter [800/9000] | Loss: 0.4531 | LR: 1.00e-04 | Elapsed: 165.7s
+2026-12-10 22:33:17,341 - Iter [900/9000] | Loss: 0.4338 | LR: 1.00e-04 | Elapsed: 186.6s
+2026-12-10 22:33:38,011 - Iter [1000/9000] | Loss: 0.3684 | LR: 1.00e-04 | Elapsed: 207.3s
+2026-12-10 22:33:58,693 - Iter [1100/9000] | Loss: 0.3978 | LR: 1.00e-04 | Elapsed: 228.0s
+2026-12-10 22:34:19,380 - Iter [1200/9000] | Loss: 0.3976 | LR: 1.00e-04 | Elapsed: 248.7s
+2026-12-10 22:34:40,058 - Iter [1300/9000] | Loss: 0.3688 | LR: 1.00e-04 | Elapsed: 269.3s
+2026-12-10 22:35:00,911 - Iter [1400/9000] | Loss: 0.3591 | LR: 1.00e-04 | Elapsed: 290.2s
+2026-12-10 22:35:21,595 - Iter [1500/9000] | Loss: 0.3297 | LR: 3.00e-05 | Elapsed: 310.9s
+2026-12-10 22:35:42,271 - Iter [1600/9000] | Loss: 0.2618 | LR: 3.00e-05 | Elapsed: 331.5s
+2026-12-10 22:36:02,950 - Iter [1700/9000] | Loss: 0.2331 | LR: 3.00e-05 | Elapsed: 352.2s
+2026-12-10 22:36:23,803 - Iter [1800/9000] | Loss: 0.2176 | LR: 3.00e-05 | Elapsed: 373.1s
+2026-12-10 22:36:44,484 - Iter [1900/9000] | Loss: 0.2149 | LR: 3.00e-05 | Elapsed: 393.8s
+2026-12-10 22:37:05,167 - Iter [2000/9000] | Loss: 0.2063 | LR: 3.00e-05 | Elapsed: 414.4s
+2026-12-10 22:37:25,840 - Iter [2100/9000] | Loss: 0.2111 | LR: 3.00e-05 | Elapsed: 435.1s
+2026-12-10 22:37:46,710 - Iter [2200/9000] | Loss: 0.2028 | LR: 3.00e-05 | Elapsed: 456.0s
+2026-12-10 22:38:07,392 - Iter [2300/9000] | Loss: 0.1947 | LR: 3.00e-05 | Elapsed: 476.7s
+2026-12-10 22:38:28,073 - Iter [2400/9000] | Loss: 0.1942 | LR: 3.00e-05 | Elapsed: 497.3s
+2026-12-10 22:38:48,741 - Iter [2500/9000] | Loss: 0.1932 | LR: 3.00e-05 | Elapsed: 518.0s
+2026-12-10 22:39:09,425 - Iter [2600/9000] | Loss: 0.1928 | LR: 3.00e-05 | Elapsed: 538.7s
+2026-12-10 22:39:30,279 - Iter [2700/9000] | Loss: 0.1791 | LR: 3.00e-05 | Elapsed: 559.6s
+2026-12-10 22:39:50,963 - Iter [2800/9000] | Loss: 0.1824 | LR: 3.00e-05 | Elapsed: 580.2s
+2026-12-10 22:40:11,654 - Iter [2900/9000] | Loss: 0.1820 | LR: 3.00e-05 | Elapsed: 600.9s
+2026-12-10 22:40:32,340 - Iter [3000/9000] | Loss: 0.1844 | LR: 9.00e-06 | Elapsed: 621.6s
+2026-12-10 22:40:53,223 - Iter [3100/9000] | Loss: 0.1532 | LR: 9.00e-06 | Elapsed: 642.5s
+2026-12-10 22:41:13,907 - Iter [3200/9000] | Loss: 0.1360 | LR: 9.00e-06 | Elapsed: 663.2s
+2026-12-10 22:41:34,577 - Iter [3300/9000] | Loss: 0.1376 | LR: 9.00e-06 | Elapsed: 683.9s
+2026-12-10 22:41:55,247 - Iter [3400/9000] | Loss: 0.1408 | LR: 9.00e-06 | Elapsed: 704.5s
+2026-12-10 22:42:16,124 - Iter [3500/9000] | Loss: 0.1496 | LR: 9.00e-06 | Elapsed: 725.4s
+2026-12-10 22:42:36,801 - Iter [3600/9000] | Loss: 0.1360 | LR: 9.00e-06 | Elapsed: 746.1s
+2026-12-10 22:42:57,478 - Iter [3700/9000] | Loss: 0.1328 | LR: 9.00e-06 | Elapsed: 766.8s
+2026-12-10 22:43:18,152 - Iter [3800/9000] | Loss: 0.1388 | LR: 9.00e-06 | Elapsed: 787.4s
+2026-12-10 22:43:38,821 - Iter [3900/9000] | Loss: 0.1344 | LR: 9.00e-06 | Elapsed: 808.1s
+2026-12-10 22:43:59,650 - Iter [4000/9000] | Loss: 0.1322 | LR: 9.00e-06 | Elapsed: 828.9s
+2026-12-10 22:44:20,319 - Iter [4100/9000] | Loss: 0.1279 | LR: 9.00e-06 | Elapsed: 849.6s
+2026-12-10 22:44:40,993 - Iter [4200/9000] | Loss: 0.1250 | LR: 9.00e-06 | Elapsed: 870.3s
+2026-12-10 22:45:01,664 - Iter [4300/9000] | Loss: 0.1271 | LR: 9.00e-06 | Elapsed: 890.9s
+2026-12-10 22:45:22,526 - Iter [4400/9000] | Loss: 0.1260 | LR: 9.00e-06 | Elapsed: 911.8s
+2026-12-10 22:45:43,207 - Iter [4500/9000] | Loss: 0.1269 | LR: 2.70e-06 | Elapsed: 932.5s
+2026-12-10 22:46:03,892 - Iter [4600/9000] | Loss: 0.1239 | LR: 2.70e-06 | Elapsed: 953.2s
+2026-12-10 22:46:24,578 - Iter [4700/9000] | Loss: 0.1163 | LR: 2.70e-06 | Elapsed: 973.9s
+2026-12-10 22:46:45,261 - Iter [4800/9000] | Loss: 0.1186 | LR: 2.70e-06 | Elapsed: 994.5s
+2026-12-10 22:47:06,130 - Iter [4900/9000] | Loss: 0.1141 | LR: 2.70e-06 | Elapsed: 1015.4s
+2026-12-10 22:47:26,811 - Iter [5000/9000] | Loss: 0.1098 | LR: 2.70e-06 | Elapsed: 1036.1s
+2026-12-10 22:47:47,497 - Iter [5100/9000] | Loss: 0.1119 | LR: 2.70e-06 | Elapsed: 1056.8s
+2026-12-10 22:48:08,157 - Iter [5200/9000] | Loss: 0.1124 | LR: 2.70e-06 | Elapsed: 1077.4s
+2026-12-10 22:48:29,007 - Iter [5300/9000] | Loss: 0.1147 | LR: 2.70e-06 | Elapsed: 1098.3s
+2026-12-10 22:48:49,676 - Iter [5400/9000] | Loss: 0.1068 | LR: 2.70e-06 | Elapsed: 1119.0s
+2026-12-10 22:49:10,354 - Iter [5500/9000] | Loss: 0.1116 | LR: 2.70e-06 | Elapsed: 1139.6s
+2026-12-10 22:49:31,022 - Iter [5600/9000] | Loss: 0.1102 | LR: 2.70e-06 | Elapsed: 1160.3s
+2026-12-10 22:49:51,882 - Iter [5700/9000] | Loss: 0.1131 | LR: 2.70e-06 | Elapsed: 1181.2s
+2026-12-10 22:50:12,573 - Iter [5800/9000] | Loss: 0.1092 | LR: 2.70e-06 | Elapsed: 1201.8s
+2026-12-10 22:50:33,250 - Iter [5900/9000] | Loss: 0.1074 | LR: 2.70e-06 | Elapsed: 1222.5s
+2026-12-10 22:50:53,921 - Iter [6000/9000] | Loss: 0.1130 | LR: 8.10e-07 | Elapsed: 1243.2s
+2026-12-10 22:51:14,590 - Iter [6100/9000] | Loss: 0.1082 | LR: 8.10e-07 | Elapsed: 1263.9s
+2026-12-10 22:51:35,447 - Iter [6200/9000] | Loss: 0.1071 | LR: 8.10e-07 | Elapsed: 1284.7s
+2026-12-10 22:51:56,116 - Iter [6300/9000] | Loss: 0.1075 | LR: 8.10e-07 | Elapsed: 1305.4s
+2026-12-10 22:52:16,788 - Iter [6400/9000] | Loss: 0.1054 | LR: 8.10e-07 | Elapsed: 1326.1s
+2026-12-10 22:52:37,458 - Iter [6500/9000] | Loss: 0.1083 | LR: 8.10e-07 | Elapsed: 1346.7s
+2026-12-10 22:52:58,311 - Iter [6600/9000] | Loss: 0.1028 | LR: 8.10e-07 | Elapsed: 1367.6s
+2026-12-10 22:53:18,976 - Iter [6700/9000] | Loss: 0.1055 | LR: 8.10e-07 | Elapsed: 1388.3s
+2026-12-10 22:53:39,645 - Iter [6800/9000] | Loss: 0.1086 | LR: 8.10e-07 | Elapsed: 1408.9s
+2026-12-10 22:54:00,316 - Iter [6900/9000] | Loss: 0.1064 | LR: 8.10e-07 | Elapsed: 1429.6s
+2026-12-10 22:54:21,193 - Iter [7000/9000] | Loss: 0.1093 | LR: 8.10e-07 | Elapsed: 1450.5s
+2026-12-10 22:54:41,850 - Iter [7100/9000] | Loss: 0.1044 | LR: 8.10e-07 | Elapsed: 1471.1s
+2026-12-10 22:55:02,509 - Iter [7200/9000] | Loss: 0.1042 | LR: 8.10e-07 | Elapsed: 1491.8s
+2026-12-10 22:55:23,182 - Iter [7300/9000] | Loss: 0.1045 | LR: 8.10e-07 | Elapsed: 1512.5s
+2026-12-10 22:55:43,847 - Iter [7400/9000] | Loss: 0.1039 | LR: 8.10e-07 | Elapsed: 1533.1s
+2026-12-10 22:56:04,725 - Iter [7500/9000] | Loss: 0.1047 | LR: 8.10e-07 | Elapsed: 1554.0s
+2026-12-10 22:56:25,395 - Iter [7600/9000] | Loss: 0.1025 | LR: 8.10e-07 | Elapsed: 1574.7s
+2026-12-10 22:56:46,079 - Iter [7700/9000] | Loss: 0.1013 | LR: 8.10e-07 | Elapsed: 1595.4s
+2026-12-10 22:57:06,758 - Iter [7800/9000] | Loss: 0.1040 | LR: 8.10e-07 | Elapsed: 1616.0s
+2026-12-10 22:57:27,645 - Iter [7900/9000] | Loss: 0.1032 | LR: 8.10e-07 | Elapsed: 1636.9s
+2026-12-10 22:57:48,322 - Iter [8000/9000] | Loss: 0.1074 | LR: 8.10e-07 | Elapsed: 1657.6s
+2026-12-10 22:58:09,003 - Iter [8100/9000] | Loss: 0.1014 | LR: 8.10e-07 | Elapsed: 1678.3s
+2026-12-10 22:58:29,672 - Iter [8200/9000] | Loss: 0.1030 | LR: 8.10e-07 | Elapsed: 1698.9s
+2026-12-10 22:58:50,351 - Iter [8300/9000] | Loss: 0.1048 | LR: 8.10e-07 | Elapsed: 1719.6s
+2026-12-10 22:59:11,223 - Iter [8400/9000] | Loss: 0.1039 | LR: 8.10e-07 | Elapsed: 1740.5s
+2026-12-10 22:59:31,894 - Iter [8500/9000] | Loss: 0.1030 | LR: 8.10e-07 | Elapsed: 1761.2s
+2026-12-10 22:59:52,580 - Iter [8600/9000] | Loss: 0.1016 | LR: 8.10e-07 | Elapsed: 1781.9s
+2026-12-10 23:00:13,263 - Iter [8700/9000] | Loss: 0.1008 | LR: 8.10e-07 | Elapsed: 1802.5s
+2026-12-10 23:00:34,112 - Iter [8800/9000] | Loss: 0.1031 | LR: 8.10e-07 | Elapsed: 1823.4s
+2026-12-10 23:00:54,795 - Iter [8900/9000] | Loss: 0.1027 | LR: 8.10e-07 | Elapsed: 1844.1s
+2026-12-10 23:01:15,475 - Iter [9000/9000] | Loss: 0.1045 | LR: 8.10e-07 | Elapsed: 1864.8s
+2026-12-10 23:01:15,649 - --> Final model kaydedildi (100% Train): /mnt/data_storage/commons/Merve/hust_checkpoints/model_3_final.pth
+2026-12-10 23:01:15,652 - === Model-4 Eğitimi Başlıyor (GPU: 0) ===
+2026-12-10 23:01:15,652 - Model-4 için kullanılan sabitlenmiş Model-2 ağırlığı: /mnt/data_storage/commons/Merve/hust_checkpoints/model_2_best.pth
+/home/merve/Projelerim/HUST/DFGC2023-2nd/venv/lib/python3.10/site-packages/albumentations/core/validation.py:114: UserWarning: ShiftScaleRotate is a special case of Affine transform. Please use Affine transform instead.
+  original_init(self, **validated_kwargs)
+[W1210 23:01:19.186532337 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 9059696640 bytes (free: 2600730624, total: 33671348224).
+[W1210 23:01:19.331368284 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 9059696640 bytes (free: 8986558464, total: 33671348224).
+2026-12-10 23:03:13,707 - Iter [100/540] | Loss: 2.3074 | LR: 3.00e-05 | Elapsed: 117.8s
+2026-12-10 23:05:11,758 - Iter [200/540] | Loss: 0.2919 | LR: 9.00e-06 | Elapsed: 235.8s
+2026-12-10 23:07:09,495 - Iter [300/540] | Loss: 0.2652 | LR: 2.70e-06 | Elapsed: 353.6s
+2026-12-10 23:09:07,821 - Iter [400/540] | Loss: 0.2605 | LR: 8.10e-07 | Elapsed: 471.9s
+2026-12-10 23:11:03,983 - Iter [500/540] | Loss: 0.2550 | LR: 8.10e-07 | Elapsed: 588.1s
+2026-12-10 23:11:51,150 - Iter [540/540] | Loss: 0.1006 | LR: 8.10e-07 | Elapsed: 635.2s
+2026-12-10 23:11:53,004 - --> Final model kaydedildi (100% Train): /mnt/data_storage/commons/Merve/hust_checkpoints/model_4_lstm_final.pth
+2026-12-10 23:11:53,006 - === Model-5 Eğitimi Başlıyor (GPU: 0) ===
+2026-12-10 23:11:53,036 - --- Model-5 | Fold 1/5 Başlıyor ---
+/home/merve/Projelerim/HUST/DFGC2023-2nd/venv/lib/python3.10/site-packages/albumentations/core/validation.py:114: UserWarning: ShiftScaleRotate is a special case of Affine transform. Please use Affine transform instead.
+  original_init(self, **validated_kwargs)
+2026-12-10 23:12:24,699 - Iter [100/3500] | Loss: 1.4541 | LR: 1.00e-04 | Elapsed: 31.5s
+2026-12-10 23:12:55,980 - Iter [200/3500] | Loss: 0.8109 | LR: 1.00e-04 | Elapsed: 62.7s
+2026-12-10 23:13:27,533 - Iter [300/3500] | Loss: 0.6006 | LR: 1.00e-04 | Elapsed: 94.3s
+2026-12-10 23:13:58,880 - Iter [400/3500] | Loss: 0.4936 | LR: 1.00e-04 | Elapsed: 125.6s
+2026-12-10 23:14:30,477 - Iter [500/3500] | Loss: 0.4616 | LR: 1.00e-04 | Elapsed: 157.2s
+2026-12-10 23:14:34,521 - [VAL @ Iter 500] MSE: 0.2410 | R2: 0.6097 | PLCC: 0.8396 | SRCC: 0.8427 | Score: 0.8412
+2026-12-10 23:14:34,564 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold1_best.pth (Score: 0.8412)
+2026-12-10 23:15:05,854 - Iter [600/3500] | Loss: 0.3665 | LR: 3.00e-05 | Elapsed: 192.6s
+2026-12-10 23:15:37,435 - Iter [700/3500] | Loss: 0.2991 | LR: 3.00e-05 | Elapsed: 224.2s
+2026-12-10 23:16:08,781 - Iter [800/3500] | Loss: 0.2720 | LR: 3.00e-05 | Elapsed: 255.5s
+2026-12-10 23:16:40,080 - Iter [900/3500] | Loss: 0.2546 | LR: 3.00e-05 | Elapsed: 286.8s
+2026-12-10 23:17:11,646 - Iter [1000/3500] | Loss: 0.2437 | LR: 3.00e-05 | Elapsed: 318.4s
+2026-12-10 23:17:15,881 - [VAL @ Iter 1000] MSE: 0.1727 | R2: 0.7203 | PLCC: 0.8547 | SRCC: 0.8449 | Score: 0.8498
+2026-12-10 23:17:15,924 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold1_best.pth (Score: 0.8498)
+2026-12-10 23:17:47,211 - Iter [1100/3500] | Loss: 0.2321 | LR: 3.00e-05 | Elapsed: 354.0s
+2026-12-10 23:18:18,775 - Iter [1200/3500] | Loss: 0.2150 | LR: 9.00e-06 | Elapsed: 385.5s
+2026-12-10 23:18:50,079 - Iter [1300/3500] | Loss: 0.1900 | LR: 9.00e-06 | Elapsed: 416.8s
+2026-12-10 23:19:21,675 - Iter [1400/3500] | Loss: 0.1886 | LR: 9.00e-06 | Elapsed: 448.4s
+2026-12-10 23:19:52,984 - Iter [1500/3500] | Loss: 0.1791 | LR: 9.00e-06 | Elapsed: 479.7s
+2026-12-10 23:19:57,037 - [VAL @ Iter 1500] MSE: 0.1676 | R2: 0.7285 | PLCC: 0.8586 | SRCC: 0.8526 | Score: 0.8556
+2026-12-10 23:19:57,082 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold1_best.pth (Score: 0.8556)
+2026-12-10 23:20:28,392 - Iter [1600/3500] | Loss: 0.1819 | LR: 9.00e-06 | Elapsed: 515.2s
+2026-12-10 23:20:59,947 - Iter [1700/3500] | Loss: 0.1757 | LR: 9.00e-06 | Elapsed: 546.7s
+2026-12-10 23:21:31,249 - Iter [1800/3500] | Loss: 0.1681 | LR: 2.70e-06 | Elapsed: 578.0s
+2026-12-10 23:22:02,803 - Iter [1900/3500] | Loss: 0.1665 | LR: 2.70e-06 | Elapsed: 609.6s
+2026-12-10 23:22:34,103 - Iter [2000/3500] | Loss: 0.1599 | LR: 2.70e-06 | Elapsed: 640.9s
+2026-12-10 23:22:38,143 - [VAL @ Iter 2000] MSE: 0.1701 | R2: 0.7245 | PLCC: 0.8583 | SRCC: 0.8518 | Score: 0.8551
+2026-12-10 23:23:09,725 - Iter [2100/3500] | Loss: 0.1626 | LR: 2.70e-06 | Elapsed: 676.5s
+2026-12-10 23:23:41,034 - Iter [2200/3500] | Loss: 0.1569 | LR: 2.70e-06 | Elapsed: 707.8s
+2026-12-10 23:24:12,332 - Iter [2300/3500] | Loss: 0.1540 | LR: 2.70e-06 | Elapsed: 739.1s
+2026-12-10 23:24:43,879 - Iter [2400/3500] | Loss: 0.1508 | LR: 8.10e-07 | Elapsed: 770.6s
+2026-12-10 23:25:15,194 - Iter [2500/3500] | Loss: 0.1505 | LR: 8.10e-07 | Elapsed: 802.0s
+2026-12-10 23:25:19,224 - [VAL @ Iter 2500] MSE: 0.1695 | R2: 0.7256 | PLCC: 0.8591 | SRCC: 0.8527 | Score: 0.8559
+2026-12-10 23:25:19,269 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold1_best.pth (Score: 0.8559)
+2026-12-10 23:25:50,881 - Iter [2600/3500] | Loss: 0.1543 | LR: 8.10e-07 | Elapsed: 837.6s
+2026-12-10 23:26:22,210 - Iter [2700/3500] | Loss: 0.1511 | LR: 8.10e-07 | Elapsed: 869.0s
+2026-12-10 23:26:53,789 - Iter [2800/3500] | Loss: 0.1540 | LR: 8.10e-07 | Elapsed: 900.6s
+2026-12-10 23:27:25,133 - Iter [2900/3500] | Loss: 0.1517 | LR: 8.10e-07 | Elapsed: 931.9s
+2026-12-10 23:27:56,461 - Iter [3000/3500] | Loss: 0.1497 | LR: 8.10e-07 | Elapsed: 963.2s
+2026-12-10 23:28:00,498 - [VAL @ Iter 3000] MSE: 0.1709 | R2: 0.7233 | PLCC: 0.8584 | SRCC: 0.8530 | Score: 0.8557
+2026-12-10 23:28:32,128 - Iter [3100/3500] | Loss: 0.1461 | LR: 8.10e-07 | Elapsed: 998.9s
+2026-12-10 23:29:03,445 - Iter [3200/3500] | Loss: 0.1505 | LR: 8.10e-07 | Elapsed: 1030.2s
+2026-12-10 23:29:35,061 - Iter [3300/3500] | Loss: 0.1448 | LR: 8.10e-07 | Elapsed: 1061.8s
+2026-12-10 23:30:06,390 - Iter [3400/3500] | Loss: 0.1464 | LR: 8.10e-07 | Elapsed: 1093.2s
+2026-12-10 23:30:37,966 - Iter [3500/3500] | Loss: 0.1482 | LR: 8.10e-07 | Elapsed: 1124.7s
+2026-12-10 23:30:42,047 - [VAL @ Iter 3500] MSE: 0.1692 | R2: 0.7260 | PLCC: 0.8583 | SRCC: 0.8521 | Score: 0.8552
+2026-12-10 23:30:42,221 - --- Model-5 | Fold 2/5 Başlıyor ---
+/home/merve/Projelerim/HUST/DFGC2023-2nd/venv/lib/python3.10/site-packages/albumentations/core/validation.py:114: UserWarning: ShiftScaleRotate is a special case of Affine transform. Please use Affine transform instead.
+  original_init(self, **validated_kwargs)
+2026-12-10 23:31:14,012 - Iter [100/3500] | Loss: 1.4348 | LR: 1.00e-04 | Elapsed: 31.6s
+2026-12-10 23:31:45,355 - Iter [200/3500] | Loss: 0.7872 | LR: 1.00e-04 | Elapsed: 62.9s
+2026-12-10 23:32:16,948 - Iter [300/3500] | Loss: 0.6292 | LR: 1.00e-04 | Elapsed: 94.5s
+2026-12-10 23:32:48,282 - Iter [400/3500] | Loss: 0.5326 | LR: 1.00e-04 | Elapsed: 125.9s
+2026-12-10 23:33:19,915 - Iter [500/3500] | Loss: 0.4707 | LR: 1.00e-04 | Elapsed: 157.5s
+2026-12-10 23:33:23,828 - [VAL @ Iter 500] MSE: 0.1971 | R2: 0.7534 | PLCC: 0.8681 | SRCC: 0.8826 | Score: 0.8754
+2026-12-10 23:33:23,873 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold2_best.pth (Score: 0.8754)
+2026-12-10 23:33:55,213 - Iter [600/3500] | Loss: 0.3955 | LR: 3.00e-05 | Elapsed: 192.8s
+2026-12-10 23:34:26,846 - Iter [700/3500] | Loss: 0.3255 | LR: 3.00e-05 | Elapsed: 224.4s
+2026-12-10 23:34:58,178 - Iter [800/3500] | Loss: 0.2877 | LR: 3.00e-05 | Elapsed: 255.8s
+2026-12-10 23:35:29,512 - Iter [900/3500] | Loss: 0.2763 | LR: 3.00e-05 | Elapsed: 287.1s
+2026-12-10 23:36:01,090 - Iter [1000/3500] | Loss: 0.2603 | LR: 3.00e-05 | Elapsed: 318.7s
+2026-12-10 23:36:04,986 - [VAL @ Iter 1000] MSE: 0.2032 | R2: 0.7457 | PLCC: 0.8679 | SRCC: 0.8790 | Score: 0.8735
+2026-12-10 23:36:36,299 - Iter [1100/3500] | Loss: 0.2565 | LR: 3.00e-05 | Elapsed: 353.9s
+2026-12-10 23:37:07,894 - Iter [1200/3500] | Loss: 0.2386 | LR: 9.00e-06 | Elapsed: 385.5s
+2026-12-10 23:37:39,196 - Iter [1300/3500] | Loss: 0.2084 | LR: 9.00e-06 | Elapsed: 416.8s
+2026-12-10 23:38:10,803 - Iter [1400/3500] | Loss: 0.2045 | LR: 9.00e-06 | Elapsed: 448.4s
+2026-12-10 23:38:42,126 - Iter [1500/3500] | Loss: 0.2001 | LR: 9.00e-06 | Elapsed: 479.7s
+2026-12-10 23:38:46,035 - [VAL @ Iter 1500] MSE: 0.2130 | R2: 0.7335 | PLCC: 0.8581 | SRCC: 0.8711 | Score: 0.8646
+2026-12-10 23:39:17,364 - Iter [1600/3500] | Loss: 0.1934 | LR: 9.00e-06 | Elapsed: 514.9s
+2026-12-10 23:39:48,984 - Iter [1700/3500] | Loss: 0.1889 | LR: 9.00e-06 | Elapsed: 546.6s
+2026-12-10 23:40:20,322 - Iter [1800/3500] | Loss: 0.1831 | LR: 2.70e-06 | Elapsed: 577.9s
+2026-12-10 23:40:51,892 - Iter [1900/3500] | Loss: 0.1734 | LR: 2.70e-06 | Elapsed: 609.5s
+2026-12-10 23:41:23,217 - Iter [2000/3500] | Loss: 0.1725 | LR: 2.70e-06 | Elapsed: 640.8s
+2026-12-10 23:41:27,157 - [VAL @ Iter 2000] MSE: 0.2201 | R2: 0.7246 | PLCC: 0.8597 | SRCC: 0.8724 | Score: 0.8661
+2026-12-10 23:41:58,732 - Iter [2100/3500] | Loss: 0.1749 | LR: 2.70e-06 | Elapsed: 676.3s
+2026-12-10 23:42:30,047 - Iter [2200/3500] | Loss: 0.1695 | LR: 2.70e-06 | Elapsed: 707.6s
+2026-12-10 23:43:01,373 - Iter [2300/3500] | Loss: 0.1652 | LR: 2.70e-06 | Elapsed: 738.9s
+2026-12-10 23:43:32,975 - Iter [2400/3500] | Loss: 0.1626 | LR: 8.10e-07 | Elapsed: 770.6s
+2026-12-10 23:44:04,300 - Iter [2500/3500] | Loss: 0.1628 | LR: 8.10e-07 | Elapsed: 801.9s
+2026-12-10 23:44:08,237 - [VAL @ Iter 2500] MSE: 0.2146 | R2: 0.7315 | PLCC: 0.8610 | SRCC: 0.8732 | Score: 0.8671
+2026-12-10 23:44:39,812 - Iter [2600/3500] | Loss: 0.1679 | LR: 8.10e-07 | Elapsed: 837.4s
+2026-12-10 23:45:11,144 - Iter [2700/3500] | Loss: 0.1623 | LR: 8.10e-07 | Elapsed: 868.7s
+2026-12-10 23:45:42,774 - Iter [2800/3500] | Loss: 0.1679 | LR: 8.10e-07 | Elapsed: 900.3s
+2026-12-10 23:46:14,117 - Iter [2900/3500] | Loss: 0.1616 | LR: 8.10e-07 | Elapsed: 931.7s
+2026-12-10 23:46:45,437 - Iter [3000/3500] | Loss: 0.1563 | LR: 8.10e-07 | Elapsed: 963.0s
+2026-12-10 23:46:49,405 - [VAL @ Iter 3000] MSE: 0.2144 | R2: 0.7318 | PLCC: 0.8618 | SRCC: 0.8734 | Score: 0.8676
+2026-12-10 23:47:20,981 - Iter [3100/3500] | Loss: 0.1608 | LR: 8.10e-07 | Elapsed: 998.6s
+2026-12-10 23:47:52,317 - Iter [3200/3500] | Loss: 0.1622 | LR: 8.10e-07 | Elapsed: 1029.9s
+2026-12-10 23:48:23,915 - Iter [3300/3500] | Loss: 0.1624 | LR: 8.10e-07 | Elapsed: 1061.5s
+2026-12-10 23:48:55,229 - Iter [3400/3500] | Loss: 0.1581 | LR: 8.10e-07 | Elapsed: 1092.8s
+2026-12-10 23:49:26,813 - Iter [3500/3500] | Loss: 0.1618 | LR: 8.10e-07 | Elapsed: 1124.4s
+2026-12-10 23:49:30,767 - [VAL @ Iter 3500] MSE: 0.2168 | R2: 0.7287 | PLCC: 0.8606 | SRCC: 0.8725 | Score: 0.8665
+2026-12-10 23:49:30,940 - --- Model-5 | Fold 3/5 Başlıyor ---
+/home/merve/Projelerim/HUST/DFGC2023-2nd/venv/lib/python3.10/site-packages/albumentations/core/validation.py:114: UserWarning: ShiftScaleRotate is a special case of Affine transform. Please use Affine transform instead.
+  original_init(self, **validated_kwargs)
+2026-12-10 23:50:02,710 - Iter [100/3500] | Loss: 1.3421 | LR: 1.00e-04 | Elapsed: 31.6s
+2026-12-10 23:50:34,021 - Iter [200/3500] | Loss: 0.7593 | LR: 1.00e-04 | Elapsed: 62.9s
+2026-12-10 23:51:05,613 - Iter [300/3500] | Loss: 0.6079 | LR: 1.00e-04 | Elapsed: 94.5s
+2026-12-10 23:51:36,955 - Iter [400/3500] | Loss: 0.5076 | LR: 1.00e-04 | Elapsed: 125.8s
+2026-12-10 23:52:08,563 - Iter [500/3500] | Loss: 0.4521 | LR: 1.00e-04 | Elapsed: 157.4s
+2026-12-10 23:52:12,244 - [VAL @ Iter 500] MSE: 0.1688 | R2: 0.6848 | PLCC: 0.8396 | SRCC: 0.8451 | Score: 0.8423
+2026-12-10 23:52:12,287 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold3_best.pth (Score: 0.8423)
+2026-12-10 23:52:43,597 - Iter [600/3500] | Loss: 0.4000 | LR: 3.00e-05 | Elapsed: 192.4s
+2026-12-10 23:53:15,179 - Iter [700/3500] | Loss: 0.3202 | LR: 3.00e-05 | Elapsed: 224.0s
+2026-12-10 23:53:46,500 - Iter [800/3500] | Loss: 0.2816 | LR: 3.00e-05 | Elapsed: 255.4s
+2026-12-10 23:54:17,799 - Iter [900/3500] | Loss: 0.2691 | LR: 3.00e-05 | Elapsed: 286.7s
+2026-12-10 23:54:49,421 - Iter [1000/3500] | Loss: 0.2585 | LR: 3.00e-05 | Elapsed: 318.3s
+2026-12-10 23:54:53,047 - [VAL @ Iter 1000] MSE: 0.1932 | R2: 0.6392 | PLCC: 0.8004 | SRCC: 0.8113 | Score: 0.8058
+2026-12-10 23:55:24,351 - Iter [1100/3500] | Loss: 0.2499 | LR: 3.00e-05 | Elapsed: 353.2s
+2026-12-10 23:55:55,973 - Iter [1200/3500] | Loss: 0.2362 | LR: 9.00e-06 | Elapsed: 384.8s
+2026-12-10 23:56:27,296 - Iter [1300/3500] | Loss: 0.2146 | LR: 9.00e-06 | Elapsed: 416.1s
+2026-12-10 23:56:58,936 - Iter [1400/3500] | Loss: 0.1954 | LR: 9.00e-06 | Elapsed: 447.8s
+2026-12-10 23:57:30,266 - Iter [1500/3500] | Loss: 0.1957 | LR: 9.00e-06 | Elapsed: 479.1s
+2026-12-10 23:57:33,934 - [VAL @ Iter 1500] MSE: 0.2069 | R2: 0.6135 | PLCC: 0.7884 | SRCC: 0.8045 | Score: 0.7964
+2026-12-10 23:58:05,224 - Iter [1600/3500] | Loss: 0.1942 | LR: 9.00e-06 | Elapsed: 514.1s
+2026-12-10 23:58:36,829 - Iter [1700/3500] | Loss: 0.1912 | LR: 9.00e-06 | Elapsed: 545.7s
+2026-12-10 23:59:08,153 - Iter [1800/3500] | Loss: 0.1870 | LR: 2.70e-06 | Elapsed: 577.0s
+2026-12-10 23:59:39,751 - Iter [1900/3500] | Loss: 0.1823 | LR: 2.70e-06 | Elapsed: 608.6s
+2026-12-11 00:00:11,066 - Iter [2000/3500] | Loss: 0.1753 | LR: 2.70e-06 | Elapsed: 639.9s
+2026-12-11 00:00:14,744 - [VAL @ Iter 2000] MSE: 0.2070 | R2: 0.6134 | PLCC: 0.7905 | SRCC: 0.8075 | Score: 0.7990
+2026-12-11 00:00:46,321 - Iter [2100/3500] | Loss: 0.1802 | LR: 2.70e-06 | Elapsed: 675.2s
+2026-12-11 00:01:17,622 - Iter [2200/3500] | Loss: 0.1688 | LR: 2.70e-06 | Elapsed: 706.5s
+2026-12-11 00:01:48,941 - Iter [2300/3500] | Loss: 0.1772 | LR: 2.70e-06 | Elapsed: 737.8s
+2026-12-11 00:02:20,557 - Iter [2400/3500] | Loss: 0.1661 | LR: 8.10e-07 | Elapsed: 769.4s
+2026-12-11 00:02:51,870 - Iter [2500/3500] | Loss: 0.1642 | LR: 8.10e-07 | Elapsed: 800.7s
+2026-12-11 00:02:55,522 - [VAL @ Iter 2500] MSE: 0.2063 | R2: 0.6146 | PLCC: 0.7882 | SRCC: 0.8018 | Score: 0.7950
+2026-12-11 00:03:27,114 - Iter [2600/3500] | Loss: 0.1719 | LR: 8.10e-07 | Elapsed: 836.0s
+2026-12-11 00:03:58,441 - Iter [2700/3500] | Loss: 0.1630 | LR: 8.10e-07 | Elapsed: 867.3s
+2026-12-11 00:04:30,067 - Iter [2800/3500] | Loss: 0.1747 | LR: 8.10e-07 | Elapsed: 898.9s
+2026-12-11 00:05:01,400 - Iter [2900/3500] | Loss: 0.1678 | LR: 8.10e-07 | Elapsed: 930.3s
+2026-12-11 00:05:32,721 - Iter [3000/3500] | Loss: 0.1625 | LR: 8.10e-07 | Elapsed: 961.6s
+2026-12-11 00:05:36,409 - [VAL @ Iter 3000] MSE: 0.2053 | R2: 0.6165 | PLCC: 0.7887 | SRCC: 0.8026 | Score: 0.7957
+2026-12-11 00:06:07,978 - Iter [3100/3500] | Loss: 0.1666 | LR: 8.10e-07 | Elapsed: 996.8s
+2026-12-11 00:06:39,313 - Iter [3200/3500] | Loss: 0.1639 | LR: 8.10e-07 | Elapsed: 1028.2s
+2026-12-11 00:07:10,881 - Iter [3300/3500] | Loss: 0.1634 | LR: 8.10e-07 | Elapsed: 1059.7s
+2026-12-11 00:07:42,206 - Iter [3400/3500] | Loss: 0.1598 | LR: 8.10e-07 | Elapsed: 1091.1s
+2026-12-11 00:08:13,815 - Iter [3500/3500] | Loss: 0.1607 | LR: 8.10e-07 | Elapsed: 1122.7s
+2026-12-11 00:08:17,463 - [VAL @ Iter 3500] MSE: 0.2043 | R2: 0.6184 | PLCC: 0.7897 | SRCC: 0.8060 | Score: 0.7979
+2026-12-11 00:08:17,631 - --- Model-5 | Fold 4/5 Başlıyor ---
+/home/merve/Projelerim/HUST/DFGC2023-2nd/venv/lib/python3.10/site-packages/albumentations/core/validation.py:114: UserWarning: ShiftScaleRotate is a special case of Affine transform. Please use Affine transform instead.
+  original_init(self, **validated_kwargs)
+2026-12-11 00:08:49,394 - Iter [100/3500] | Loss: 1.5350 | LR: 1.00e-04 | Elapsed: 31.6s
+2026-12-11 00:09:20,716 - Iter [200/3500] | Loss: 0.8432 | LR: 1.00e-04 | Elapsed: 62.9s
+2026-12-11 00:09:52,358 - Iter [300/3500] | Loss: 0.6496 | LR: 1.00e-04 | Elapsed: 94.5s
+2026-12-11 00:10:23,693 - Iter [400/3500] | Loss: 0.5845 | LR: 1.00e-04 | Elapsed: 125.9s
+2026-12-11 00:10:55,279 - Iter [500/3500] | Loss: 0.4888 | LR: 1.00e-04 | Elapsed: 157.4s
+2026-12-11 00:10:59,418 - [VAL @ Iter 500] MSE: 0.2012 | R2: 0.5944 | PLCC: 0.8581 | SRCC: 0.8436 | Score: 0.8508
+2026-12-11 00:10:59,464 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold4_best.pth (Score: 0.8508)
+2026-12-11 00:11:30,758 - Iter [600/3500] | Loss: 0.4576 | LR: 3.00e-05 | Elapsed: 192.9s
+2026-12-11 00:12:02,350 - Iter [700/3500] | Loss: 0.3590 | LR: 3.00e-05 | Elapsed: 224.5s
+2026-12-11 00:12:33,669 - Iter [800/3500] | Loss: 0.3215 | LR: 3.00e-05 | Elapsed: 255.8s
+2026-12-11 00:13:05,016 - Iter [900/3500] | Loss: 0.3002 | LR: 3.00e-05 | Elapsed: 287.2s
+2026-12-11 00:13:36,600 - Iter [1000/3500] | Loss: 0.2822 | LR: 3.00e-05 | Elapsed: 318.8s
+2026-12-11 00:13:40,792 - [VAL @ Iter 1000] MSE: 0.1327 | R2: 0.7325 | PLCC: 0.8665 | SRCC: 0.8574 | Score: 0.8619
+2026-12-11 00:13:40,837 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold4_best.pth (Score: 0.8619)
+2026-12-11 00:14:12,140 - Iter [1100/3500] | Loss: 0.2742 | LR: 3.00e-05 | Elapsed: 354.3s
+2026-12-11 00:14:43,686 - Iter [1200/3500] | Loss: 0.2652 | LR: 9.00e-06 | Elapsed: 385.9s
+2026-12-11 00:15:14,986 - Iter [1300/3500] | Loss: 0.2261 | LR: 9.00e-06 | Elapsed: 417.2s
+2026-12-11 00:15:46,615 - Iter [1400/3500] | Loss: 0.2277 | LR: 9.00e-06 | Elapsed: 448.8s
+2026-12-11 00:16:17,937 - Iter [1500/3500] | Loss: 0.2146 | LR: 9.00e-06 | Elapsed: 480.1s
+2026-12-11 00:16:22,061 - [VAL @ Iter 1500] MSE: 0.1359 | R2: 0.7259 | PLCC: 0.8752 | SRCC: 0.8652 | Score: 0.8702
+2026-12-11 00:16:22,105 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold4_best.pth (Score: 0.8702)
+2026-12-11 00:16:53,375 - Iter [1600/3500] | Loss: 0.2141 | LR: 9.00e-06 | Elapsed: 515.5s
+2026-12-11 00:17:24,960 - Iter [1700/3500] | Loss: 0.2064 | LR: 9.00e-06 | Elapsed: 547.1s
+2026-12-11 00:17:56,296 - Iter [1800/3500] | Loss: 0.2014 | LR: 2.70e-06 | Elapsed: 578.5s
+2026-12-11 00:18:27,870 - Iter [1900/3500] | Loss: 0.1973 | LR: 2.70e-06 | Elapsed: 610.0s
+2026-12-11 00:18:59,191 - Iter [2000/3500] | Loss: 0.1901 | LR: 2.70e-06 | Elapsed: 641.4s
+2026-12-11 00:19:03,366 - [VAL @ Iter 2000] MSE: 0.1311 | R2: 0.7357 | PLCC: 0.8751 | SRCC: 0.8665 | Score: 0.8708
+2026-12-11 00:19:03,411 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold4_best.pth (Score: 0.8708)
+2026-12-11 00:19:35,016 - Iter [2100/3500] | Loss: 0.1936 | LR: 2.70e-06 | Elapsed: 677.2s
+2026-12-11 00:20:06,335 - Iter [2200/3500] | Loss: 0.1872 | LR: 2.70e-06 | Elapsed: 708.5s
+2026-12-11 00:20:37,648 - Iter [2300/3500] | Loss: 0.1833 | LR: 2.70e-06 | Elapsed: 739.8s
+2026-12-11 00:21:09,274 - Iter [2400/3500] | Loss: 0.1869 | LR: 8.10e-07 | Elapsed: 771.4s
+2026-12-11 00:21:40,582 - Iter [2500/3500] | Loss: 0.1819 | LR: 8.10e-07 | Elapsed: 802.7s
+2026-12-11 00:21:44,708 - [VAL @ Iter 2500] MSE: 0.1319 | R2: 0.7341 | PLCC: 0.8748 | SRCC: 0.8656 | Score: 0.8702
+2026-12-11 00:22:16,283 - Iter [2600/3500] | Loss: 0.1769 | LR: 8.10e-07 | Elapsed: 838.4s
+2026-12-11 00:22:47,587 - Iter [2700/3500] | Loss: 0.1810 | LR: 8.10e-07 | Elapsed: 869.8s
+2026-12-11 00:23:19,200 - Iter [2800/3500] | Loss: 0.1765 | LR: 8.10e-07 | Elapsed: 901.4s
+2026-12-11 00:23:50,531 - Iter [2900/3500] | Loss: 0.1809 | LR: 8.10e-07 | Elapsed: 932.7s
+2026-12-11 00:24:21,873 - Iter [3000/3500] | Loss: 0.1780 | LR: 8.10e-07 | Elapsed: 964.0s
+2026-12-11 00:24:26,022 - [VAL @ Iter 3000] MSE: 0.1314 | R2: 0.7350 | PLCC: 0.8758 | SRCC: 0.8669 | Score: 0.8714
+2026-12-11 00:24:26,067 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold4_best.pth (Score: 0.8714)
+2026-12-11 00:24:57,647 - Iter [3100/3500] | Loss: 0.1740 | LR: 8.10e-07 | Elapsed: 999.8s
+2026-12-11 00:25:28,973 - Iter [3200/3500] | Loss: 0.1822 | LR: 8.10e-07 | Elapsed: 1031.1s
+2026-12-11 00:26:00,539 - Iter [3300/3500] | Loss: 0.1730 | LR: 8.10e-07 | Elapsed: 1062.7s
+2026-12-11 00:26:31,867 - Iter [3400/3500] | Loss: 0.1828 | LR: 8.10e-07 | Elapsed: 1094.0s
+2026-12-11 00:27:03,460 - Iter [3500/3500] | Loss: 0.1738 | LR: 8.10e-07 | Elapsed: 1125.6s
+2026-12-11 00:27:07,566 - [VAL @ Iter 3500] MSE: 0.1309 | R2: 0.7360 | PLCC: 0.8753 | SRCC: 0.8660 | Score: 0.8706
+2026-12-11 00:27:07,746 - --- Model-5 | Fold 5/5 Başlıyor ---
+/home/merve/Projelerim/HUST/DFGC2023-2nd/venv/lib/python3.10/site-packages/albumentations/core/validation.py:114: UserWarning: ShiftScaleRotate is a special case of Affine transform. Please use Affine transform instead.
+  original_init(self, **validated_kwargs)
+2026-12-11 00:27:39,492 - Iter [100/3500] | Loss: 1.2757 | LR: 1.00e-04 | Elapsed: 31.5s
+2026-12-11 00:28:10,802 - Iter [200/3500] | Loss: 0.7444 | LR: 1.00e-04 | Elapsed: 62.8s
+2026-12-11 00:28:42,373 - Iter [300/3500] | Loss: 0.5686 | LR: 1.00e-04 | Elapsed: 94.4s
+2026-12-11 00:29:13,691 - Iter [400/3500] | Loss: 0.5062 | LR: 1.00e-04 | Elapsed: 125.7s
+2026-12-11 00:29:45,273 - Iter [500/3500] | Loss: 0.4469 | LR: 1.00e-04 | Elapsed: 157.3s
+2026-12-11 00:29:49,402 - [VAL @ Iter 500] MSE: 0.2079 | R2: 0.6063 | PLCC: 0.8047 | SRCC: 0.7757 | Score: 0.7902
+2026-12-11 00:29:49,448 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold5_best.pth (Score: 0.7902)
+2026-12-11 00:30:20,775 - Iter [600/3500] | Loss: 0.3779 | LR: 3.00e-05 | Elapsed: 192.8s
+2026-12-11 00:30:52,368 - Iter [700/3500] | Loss: 0.2999 | LR: 3.00e-05 | Elapsed: 224.4s
+2026-12-11 00:31:23,689 - Iter [800/3500] | Loss: 0.2578 | LR: 3.00e-05 | Elapsed: 255.7s
+2026-12-11 00:31:54,998 - Iter [900/3500] | Loss: 0.2522 | LR: 3.00e-05 | Elapsed: 287.0s
+2026-12-11 00:32:26,559 - Iter [1000/3500] | Loss: 0.2435 | LR: 3.00e-05 | Elapsed: 318.6s
+2026-12-11 00:32:30,710 - [VAL @ Iter 1000] MSE: 0.1918 | R2: 0.6369 | PLCC: 0.8072 | SRCC: 0.7944 | Score: 0.8008
+2026-12-11 00:32:30,755 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold5_best.pth (Score: 0.8008)
+2026-12-11 00:33:02,087 - Iter [1100/3500] | Loss: 0.2285 | LR: 3.00e-05 | Elapsed: 354.1s
+2026-12-11 00:33:33,679 - Iter [1200/3500] | Loss: 0.2160 | LR: 9.00e-06 | Elapsed: 385.7s
+2026-12-11 00:34:05,010 - Iter [1300/3500] | Loss: 0.1916 | LR: 9.00e-06 | Elapsed: 417.1s
+2026-12-11 00:34:36,567 - Iter [1400/3500] | Loss: 0.1842 | LR: 9.00e-06 | Elapsed: 448.6s
+2026-12-11 00:35:07,899 - Iter [1500/3500] | Loss: 0.1740 | LR: 9.00e-06 | Elapsed: 479.9s
+2026-12-11 00:35:12,007 - [VAL @ Iter 1500] MSE: 0.1800 | R2: 0.6590 | PLCC: 0.8158 | SRCC: 0.7977 | Score: 0.8068
+2026-12-11 00:35:12,052 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_5_fold5_best.pth (Score: 0.8068)
+2026-12-11 00:35:43,394 - Iter [1600/3500] | Loss: 0.1720 | LR: 9.00e-06 | Elapsed: 515.4s
+2026-12-11 00:36:14,986 - Iter [1700/3500] | Loss: 0.1721 | LR: 9.00e-06 | Elapsed: 547.0s
+2026-12-11 00:36:46,315 - Iter [1800/3500] | Loss: 0.1746 | LR: 2.70e-06 | Elapsed: 578.4s
+2026-12-11 00:37:17,891 - Iter [1900/3500] | Loss: 0.1551 | LR: 2.70e-06 | Elapsed: 609.9s
+2026-12-11 00:37:49,205 - Iter [2000/3500] | Loss: 0.1644 | LR: 2.70e-06 | Elapsed: 641.3s
+2026-12-11 00:37:53,350 - [VAL @ Iter 2000] MSE: 0.1808 | R2: 0.6576 | PLCC: 0.8131 | SRCC: 0.7913 | Score: 0.8022
+2026-12-11 00:38:24,915 - Iter [2100/3500] | Loss: 0.1578 | LR: 2.70e-06 | Elapsed: 677.0s
+2026-12-11 00:38:56,230 - Iter [2200/3500] | Loss: 0.1539 | LR: 2.70e-06 | Elapsed: 708.3s
+2026-12-11 00:39:27,535 - Iter [2300/3500] | Loss: 0.1652 | LR: 2.70e-06 | Elapsed: 739.6s
+2026-12-11 00:39:59,119 - Iter [2400/3500] | Loss: 0.1555 | LR: 8.10e-07 | Elapsed: 771.2s
+2026-12-11 00:40:30,446 - Iter [2500/3500] | Loss: 0.1490 | LR: 8.10e-07 | Elapsed: 802.5s
+2026-12-11 00:40:34,597 - [VAL @ Iter 2500] MSE: 0.1803 | R2: 0.6586 | PLCC: 0.8134 | SRCC: 0.7922 | Score: 0.8028
+2026-12-11 00:41:06,216 - Iter [2600/3500] | Loss: 0.1511 | LR: 8.10e-07 | Elapsed: 838.3s
+2026-12-11 00:41:37,541 - Iter [2700/3500] | Loss: 0.1505 | LR: 8.10e-07 | Elapsed: 869.6s
+2026-12-11 00:42:09,154 - Iter [2800/3500] | Loss: 0.1485 | LR: 8.10e-07 | Elapsed: 901.2s
+2026-12-11 00:42:40,479 - Iter [2900/3500] | Loss: 0.1522 | LR: 8.10e-07 | Elapsed: 932.5s
+2026-12-11 00:43:11,810 - Iter [3000/3500] | Loss: 0.1493 | LR: 8.10e-07 | Elapsed: 963.9s
+2026-12-11 00:43:16,012 - [VAL @ Iter 3000] MSE: 0.1802 | R2: 0.6587 | PLCC: 0.8140 | SRCC: 0.7944 | Score: 0.8042
+2026-12-11 00:43:47,583 - Iter [3100/3500] | Loss: 0.1462 | LR: 8.10e-07 | Elapsed: 999.6s
+2026-12-11 00:44:18,890 - Iter [3200/3500] | Loss: 0.1444 | LR: 8.10e-07 | Elapsed: 1030.9s
+2026-12-11 00:44:50,509 - Iter [3300/3500] | Loss: 0.1470 | LR: 8.10e-07 | Elapsed: 1062.6s
+2026-12-11 00:45:21,821 - Iter [3400/3500] | Loss: 0.1484 | LR: 8.10e-07 | Elapsed: 1093.9s
+2026-12-11 00:45:53,408 - Iter [3500/3500] | Loss: 0.1492 | LR: 8.10e-07 | Elapsed: 1125.5s
+2026-12-11 00:45:57,548 - [VAL @ Iter 3500] MSE: 0.1815 | R2: 0.6562 | PLCC: 0.8123 | SRCC: 0.7922 | Score: 0.8023

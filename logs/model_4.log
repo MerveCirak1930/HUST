@@ -1,0 +1,9 @@
+2026-12-10 23:01:15,652 - === Model-4 Eğitimi Başlıyor (GPU: 0) ===
+2026-12-10 23:01:15,652 - Model-4 için kullanılan sabitlenmiş Model-2 ağırlığı: /mnt/data_storage/commons/Merve/hust_checkpoints/model_2_best.pth
+2026-12-10 23:03:13,707 - Iter [100/540] | Loss: 2.3074 | LR: 3.00e-05 | Elapsed: 117.8s
+2026-12-10 23:05:11,758 - Iter [200/540] | Loss: 0.2919 | LR: 9.00e-06 | Elapsed: 235.8s
+2026-12-10 23:07:09,495 - Iter [300/540] | Loss: 0.2652 | LR: 2.70e-06 | Elapsed: 353.6s
+2026-12-10 23:09:07,821 - Iter [400/540] | Loss: 0.2605 | LR: 8.10e-07 | Elapsed: 471.9s
+2026-12-10 23:11:03,983 - Iter [500/540] | Loss: 0.2550 | LR: 8.10e-07 | Elapsed: 588.1s
+2026-12-10 23:11:51,150 - Iter [540/540] | Loss: 0.1006 | LR: 8.10e-07 | Elapsed: 635.2s
+2026-12-10 23:11:53,004 - --> Final model kaydedildi (100% Train): /mnt/data_storage/commons/Merve/hust_checkpoints/model_4_lstm_final.pth

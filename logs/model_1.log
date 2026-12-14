@@ -1,0 +1,44 @@
+2026-12-10 21:56:53,628 - === Model-1 Eğitimi Başlıyor (GPU: 0) ===
+2026-12-10 21:58:11,791 - === Model-1 Eğitimi Başlıyor (GPU: 0) ===
+2026-12-10 21:59:34,304 - === Model-1 Eğitimi Başlıyor (GPU: 0) ===
+2026-12-10 21:59:56,016 - Iter [100/3000] | Loss: 1.3922 | LR: 1.00e-04 | Elapsed: 21.3s
+2026-12-10 22:00:16,621 - Iter [200/3000] | Loss: 0.8764 | LR: 1.00e-04 | Elapsed: 41.9s
+2026-12-10 22:00:37,240 - Iter [300/3000] | Loss: 0.6560 | LR: 1.00e-04 | Elapsed: 62.6s
+2026-12-10 22:00:58,044 - Iter [400/3000] | Loss: 0.5789 | LR: 1.00e-04 | Elapsed: 83.4s
+2026-12-10 22:01:18,697 - Iter [500/3000] | Loss: 0.5340 | LR: 3.00e-05 | Elapsed: 104.0s
+2026-12-10 22:01:23,177 - [VAL @ Iter 500] MSE: 0.3115 | R2: 0.4955 | PLCC: 0.8377 | SRCC: 0.8287 | Score: 0.8332
+2026-12-10 22:01:23,239 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_1_best.pth (Score: 0.8332)
+2026-12-10 22:01:43,928 - Iter [600/3000] | Loss: 0.4084 | LR: 3.00e-05 | Elapsed: 129.2s
+2026-12-10 22:02:04,608 - Iter [700/3000] | Loss: 0.3495 | LR: 3.00e-05 | Elapsed: 149.9s
+2026-12-10 22:02:25,468 - Iter [800/3000] | Loss: 0.3264 | LR: 3.00e-05 | Elapsed: 170.8s
+2026-12-10 22:02:46,158 - Iter [900/3000] | Loss: 0.2980 | LR: 3.00e-05 | Elapsed: 191.5s
+2026-12-10 22:03:06,842 - Iter [1000/3000] | Loss: 0.3057 | LR: 9.00e-06 | Elapsed: 212.2s
+2026-12-10 22:03:11,481 - [VAL @ Iter 1000] MSE: 0.1937 | R2: 0.6864 | PLCC: 0.8541 | SRCC: 0.8511 | Score: 0.8526
+2026-12-10 22:03:11,544 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_1_best.pth (Score: 0.8526)
+2026-12-10 22:03:32,380 - Iter [1100/3000] | Loss: 0.2638 | LR: 9.00e-06 | Elapsed: 237.7s
+2026-12-10 22:03:53,056 - Iter [1200/3000] | Loss: 0.2536 | LR: 9.00e-06 | Elapsed: 258.4s
+2026-12-10 22:04:13,740 - Iter [1300/3000] | Loss: 0.2399 | LR: 9.00e-06 | Elapsed: 279.1s
+2026-12-10 22:04:34,411 - Iter [1400/3000] | Loss: 0.2435 | LR: 9.00e-06 | Elapsed: 299.7s
+2026-12-10 22:04:55,270 - Iter [1500/3000] | Loss: 0.2267 | LR: 2.70e-06 | Elapsed: 320.6s
+2026-12-10 22:04:59,717 - [VAL @ Iter 1500] MSE: 0.1696 | R2: 0.7254 | PLCC: 0.8596 | SRCC: 0.8556 | Score: 0.8576
+2026-12-10 22:04:59,783 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_1_best.pth (Score: 0.8576)
+2026-12-10 22:05:20,456 - Iter [1600/3000] | Loss: 0.2186 | LR: 2.70e-06 | Elapsed: 345.8s
+2026-12-10 22:05:41,131 - Iter [1700/3000] | Loss: 0.2214 | LR: 2.70e-06 | Elapsed: 366.4s
+2026-12-10 22:06:01,965 - Iter [1800/3000] | Loss: 0.2183 | LR: 2.70e-06 | Elapsed: 387.3s
+2026-12-10 22:06:22,641 - Iter [1900/3000] | Loss: 0.2033 | LR: 2.70e-06 | Elapsed: 408.0s
+2026-12-10 22:06:43,327 - Iter [2000/3000] | Loss: 0.2107 | LR: 8.10e-07 | Elapsed: 428.6s
+2026-12-10 22:06:47,549 - [VAL @ Iter 2000] MSE: 0.1614 | R2: 0.7386 | PLCC: 0.8627 | SRCC: 0.8557 | Score: 0.8592
+2026-12-10 22:06:47,593 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_1_best.pth (Score: 0.8592)
+2026-12-10 22:07:08,266 - Iter [2100/3000] | Loss: 0.2108 | LR: 8.10e-07 | Elapsed: 453.6s
+2026-12-10 22:07:29,124 - Iter [2200/3000] | Loss: 0.2055 | LR: 8.10e-07 | Elapsed: 474.4s
+2026-12-10 22:07:49,790 - Iter [2300/3000] | Loss: 0.2000 | LR: 8.10e-07 | Elapsed: 495.1s
+2026-12-10 22:08:10,477 - Iter [2400/3000] | Loss: 0.1997 | LR: 8.10e-07 | Elapsed: 515.8s
+2026-12-10 22:08:31,322 - Iter [2500/3000] | Loss: 0.2063 | LR: 8.10e-07 | Elapsed: 536.6s
+2026-12-10 22:08:35,704 - [VAL @ Iter 2500] MSE: 0.1611 | R2: 0.7392 | PLCC: 0.8633 | SRCC: 0.8574 | Score: 0.8604
+2026-12-10 22:08:35,744 - --> Yeni en iyi model kaydedildi: /mnt/data_storage/commons/Merve/hust_checkpoints/model_1_best.pth (Score: 0.8604)
+2026-12-10 22:08:56,421 - Iter [2600/3000] | Loss: 0.2058 | LR: 8.10e-07 | Elapsed: 561.7s
+2026-12-10 22:09:17,100 - Iter [2700/3000] | Loss: 0.1944 | LR: 8.10e-07 | Elapsed: 582.4s
+2026-12-10 22:09:37,768 - Iter [2800/3000] | Loss: 0.2024 | LR: 8.10e-07 | Elapsed: 603.1s
+2026-12-10 22:09:58,628 - Iter [2900/3000] | Loss: 0.2023 | LR: 8.10e-07 | Elapsed: 623.9s
+2026-12-10 22:10:19,310 - Iter [3000/3000] | Loss: 0.1971 | LR: 8.10e-07 | Elapsed: 644.6s
+2026-12-10 22:10:23,795 - [VAL @ Iter 3000] MSE: 0.1630 | R2: 0.7361 | PLCC: 0.8625 | SRCC: 0.8567 | Score: 0.8596
