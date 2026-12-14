@@ -22,7 +22,7 @@ Makalede önerilen topluluk (ensemble) mimarisi, ekstra harici veri setleri kull
 ## 2. Deneysel Sonuçlar (`Final Skor S`)
 
 Yarışma değerlendirme metriği:
-\[S = \frac{\text{PLCC}_1 + \text{SRCC}_1 + \text{PLCC}_2 + \text{SRCC}_2 + \text{PLCC}_3 + \text{SRCC}_3}{6}\]
+$$S = \frac{\text{PLCC}_1 + \text{SRCC}_1 + \text{PLCC}_2 + \text{SRCC}_2 + \text{PLCC}_3 + \text{SRCC}_3}{6}$$
 
 ### A. Jüri Referans Modelleri vs. Kendi Eğitimimiz (Model-1 & Model-2)
 
@@ -98,8 +98,8 @@ pip install -r requirements.txt
 ### Eğitim ve Değerlendirme
 ```bash
 # Tüm 5 temel modeli sırayla eğitmek için:
-CUDA_VISIBLE_DEVICES=0 OMP_NUM_THREADS=4 python train.py --model_id all
+python train.py --model_id all
 
 # Test fazları üzerinde çıkarım ve ensemble değerlendirmesi için:
-CUDA_VISIBLE_DEVICES=0 OMP_NUM_THREADS=4 python test.py
+python test.py
 ```
