@@ -47,6 +47,16 @@ $$S = \frac{\text{PLCC}_1 + \text{SRCC}_1 + \text{PLCC}_2 + \text{SRCC}_2 + \tex
 
 ---
 
+### C. Orijinal Makale Skorları ile Farkın Teknik Nedenleri (Ekstra Veri Seti Etkisi)
+
+Orijinal HUST makalesinde raporlanan **0.8437** liderlik tablosu skoru ile bu çalışmada elde edilen **0.8415** (Weighted Ensemble) / **0.8310** (Mean Ensemble) skorları arasındaki küçük farkın temel nedenleri şunlardır:
+
+1. **Harici Ekstra Veri Setlerinin (`Extra-1` ve `Extra-2`) Yokluğu:** Orijinal HUST ekibi, yarışmanın 700 videoluk resmi eğitim setine ek olarak dış kaynaklardan derledikleri iki büyük yardımcı veri setini (`Extra-1` ve `Extra-2`) eğitim sürecine dahil etmiştir. Bu harici veri setleri halka açık paylaşılmadığı için modellerimiz **yalnızca 700 videoluk resmi eğitim seti** ile eğitilmiştir.
+2. **Adil Kıyaslama Başarısı (`0.8114` vs. `0.8415`):** Yarışma organizatörlerinin de ekstra veri setleri olmadan aynı 700 videoluk eğitim setiyle gerçekleştirdiği resmi MindSpore referans uygulaması **0.8114** skorunda kalırken (ve bizim tarafımızdan değerlendirilen jüri kontrol noktaları **0.8045** / **0.8036** üretirken), PyTorch uygulamamız aynı veri kısıtı altında **0.8415** skoruna ulaşarak orijinal makale sonucuna (`0.8437`) yalnızca **0.0022** puan farkla yaklaşmıştır.
+3. **Sınıf ve Dağılım Dengesi:** Özellikle farklı manipülasyon türlerini barındıran **Phase 1** ve **Phase 3** test setlerinde genelleme gücünü artıran harici veri çeşitliliğinin eksikliği, tekil modellerde ve eşit ağırlıklı ortalamada (`Mean Ensemble: 0.8310`) sınırlı bir fark oluşturmuş; ancak faz bazlı ağırlık optimizasyonu (`Weighted Ensemble`) ile bu fark büyük ölçüde kapatılmıştır.
+
+---
+
 ## 3. Görsel Karşılaştırmalar
 
 ### Jüri Referans vs. Kendi Eğitimimiz (Model-1 & Model-2)
